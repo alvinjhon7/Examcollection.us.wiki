@@ -1,6 +1,6 @@
 The Microsoft Certifications are worldwide known for their certification exams and especially Microsoft AZ-100 Certification Exam is in most demand. Microsoft Azure Infrastructure and Deployment exam has in itself the potential to fulfill all your dreams of acquiring a well-paying job. This is a sure pathway to a bright future. But just like any other Certification Exam passing Microsoft Azure AZ-100 Certification Exam is not all that easy. The tough exam concepts and topics have made many of its candidates to leave their pursuit midway.
 
-However, there is no longer need to fear to fail Microsoft Certification Exam as examcollection.com have brought the perfect solution for this. Using our AZ-100 Dumps can reduce the chances of failure in the exam to great levels and passing Microsoft Azure Infrastructure and Deployment does not seem hard at all. We assure you of your success with our expertly designed Microsoft Azure AZ-100 Examcollection VCE.
+However, there is no longer need to fear to fail Microsoft Certification Exam as examcollection.us have brought the perfect solution for this. Using our AZ-100 Dumps can reduce the chances of failure in the exam to great levels and passing Microsoft Azure Infrastructure and Deployment does not seem hard at all. We assure you of your success with our expertly designed Microsoft Azure AZ-100 Examcollection VCE.
 
 ![Examcollection AZ-100 Exam VCE](https://preview.ibb.co/cLLNuz/Demo_17.jpg)
 
